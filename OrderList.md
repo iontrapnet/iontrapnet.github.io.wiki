@@ -7,4 +7,5 @@
 | 激光器 | 1 | | | 399nm | DLC DL PRO HP 399 | Toptica | 德国 | 张翔 |
 | 激光器 | 1 | | | 638nm | DLC DL PRO 638 | Toptica | 德国 | 张翔 |
 | 激光器 | 1 | | | 935nm | DLC DL PRO 940 | Toptica | 德国 | 张翔 |
+| 波长计 | 1 | | | 330-1180nm,10MHz,8通道,PID | WS8 | HighFinesse | 德国 | 张翔 |
 | 光学平台 | 6 | $19572 | $102295 | 3m*1.2m | M-RS4000-410-18 | Newport | 美国 | 姜越 |
