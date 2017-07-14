@@ -42,3 +42,9 @@
 | 25针电力引线连接     | 5  | 120.00 | 600.00  | AIR SIDE CABLE KIT               | 9921025 | MDC | 美国 |梅全鑫|
 | 25针电力引线真空线   | 5  | 470.00 | 2350.00 | VACUUM SIDE CABLE KIT            | 9921033 | MDC | 美国 |梅全鑫|
 | 真空插口             | 10 | 35.00  | 350.00  | IN VAC SOCKETS                   | 9924067 | MDC | 美国 |梅全鑫|
+| 闭循环减振超高真空恒温器 | 1 | 138365 USD | 138365 USD | | SHI-4XG-UHV-15 | Janis | 美国 | C.M.L |
+| 全固态锁模激光器 | 1 | 143750 USD | 143750 USD | 输出波长355nm | Paladin Compact 355 | Coherent | 美国 | C.M.L |
+| YB-171 | 300.0 mg | 20.35 USD/mg | 6,105 USD | | Ytterbium metal solid | National Isotope Development Center | 美国 | C.M.L |
+| YB-174 | 500.0 mg | 7.77 USD/mg | 3,885 USD | | Ytterbium metal solid | National Isotope Development Center | 美国 | C.M.L |
+| 空心阴极灯 | 5 | 19500 RMB | 97500 | | L2783-70NE-YB | 滨松光子学 | 日本 | C.M.L |
+| [部分真空零部件](https://app.yinxiang.com/Home.action#n=1e093444-8cc7-474f-97d8-7b8fcfef4239&b=f62813e1-36d4-4c32-9608-0dc0e473adcb&ses=4&sh=1&sds=5&) | 1批 | 17,216 USD | 17,216 USD | | | Kimball physics | 美国 | C.M.L |
