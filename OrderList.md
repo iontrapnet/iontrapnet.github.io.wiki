@@ -47,4 +47,4 @@
 | YB-171 | 300.0 mg | 20.35 USD/mg | 6,105 USD | | Ytterbium metal solid | National Isotope Development Center | 美国 | C.M.L |
 | YB-174 | 500.0 mg | 7.77 USD/mg | 3,885 USD | | Ytterbium metal solid | National Isotope Development Center | 美国 | C.M.L |
 | 空心阴极灯 | 5 | 19500 RMB | 97500 | | L2783-70NE-YB | 滨松光子学 | 日本 | C.M.L |
-| [部分真空零部件](https://eyun.baidu.com/enterprise/docpreview?type=private&fsid=512726294551887&size=29184&filename=Kimball%20physics%E8%AE%BE%E5%A4%87%E6%B8%85%E5%8D%95.xls&cid=8272157677562025061) | 1批 | 17,216 USD | 17,216 USD | | | Kimball physics | 美国 | C.M.L |
+| [部分真空零部件]https://eyun.baidu.com/s/3kVJtqw3) | 1批 | 17,216 USD | 17,216 USD | | | Kimball physics | 美国 | C.M.L |
