@@ -46,5 +46,5 @@
 | 全固态锁模激光器 | 1 | 143750 USD | 143750 USD | 输出波长355nm | Paladin Compact 355 | Coherent | 美国 | C.M.L |
 | YB-171 | 300.0 mg | 20.35 USD/mg | 6,105 USD | | Ytterbium metal solid | National Isotope Development Center | 美国 | C.M.L |
 | YB-174 | 500.0 mg | 7.77 USD/mg | 3,885 USD | | Ytterbium metal solid | National Isotope Development Center | 美国 | C.M.L |
-| 空心阴极灯 | 5 | 19500 RMB | 97500 | | L2783-70NE-YB | 滨松光子学 | 日本 | C.M.L |
+| 空心阴极灯 | 5 | 19500 RMB | 97500 RMB | | L2783-70NE-YB | 滨松光子学 | 日本 | C.M.L |
 | [部分真空零部件](https://eyun.baidu.com/s/3kVJtqw3) | 1批 | 17,216 USD | 17,216 USD | | | Kimball physics | 美国 | C.M.L |
