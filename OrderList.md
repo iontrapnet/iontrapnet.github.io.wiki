@@ -70,7 +70,7 @@ List for Vacuum Chamber
 - ￥98124.39
 - ￥8813.61
 
-
+> One of the angle valve used for the TPS-Mobile is out of stock, and so not ordered.
 
 ## MDC
 | Part  | Quantity | Part Number|Unit Price(USD)|
@@ -103,7 +103,7 @@ List for Vacuum Chamber
 |**Total Amount**| | | $1060.00|
 
 
-## Kimball Physics[^2]
+## Kimball Physics
 | Part  | Quantity | Part Number|
 |:------------:|:------:|:--------:|
 |Spherical Cube-4.5''|1|MCF450-SphCube-E6A8|
@@ -118,6 +118,8 @@ List for Vacuum Chamber
 |Silver Plated Bolts|10|8-32 x 1/2"|
 |Silver Plated Bolts|10|5/16-24 x 3/4"|
 |Silver Plated Bolts|10|1/4-28 x 1/2"|
+
+>Price details could be reached at the previous table.
 
 ## Pelco高效陶瓷粘合剂
 | Part  | Quantity | Part Number|Amount|
@@ -138,9 +140,6 @@ List for Vacuum Chamber
 | 总出厂价 |  |  | 18129.42 |  |  |  |  |
 | 运费及保险费 |  |  | 200.00 |  |  |  |  |
 | 总价 |  |  | 18329.42  |  |  |  |  |
-
-[^1]: The angle valve is out of stock, and so not ordered.
-[^2]: Refer to the previous table.
 
 
 -----------------
