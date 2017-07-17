@@ -34,6 +34,7 @@ List for Vacuum Chamber
 ==================
 
 > 购买人： 梅全鑫
+> 
 
 ## Kurt J. Lesker(Shanghai, China)
 | Part  | Quantity | Part Number|Unit Price(RMB)|
@@ -60,7 +61,7 @@ List for Vacuum Chamber
 |Standard Tee|1|T-0275|900.00|
 |Conical Reducer Nipple|1|CRN600X275|2280.00|
 |Grasket|2|GA-0800|545.00|
-|Angle Valve(still not available)|1|VZCR40R|5919.00|
+|Angle Valve[^1]|1|VZCR40R|5919.00|
 |Reducing Cross|1|C-0800-275|6420.00|
 |2.75'' Blank Flange|5|F0275X000N|110.00|
 
@@ -69,7 +70,7 @@ List for Vacuum Chamber
 - ￥98124.39
 - ￥8813.61
 
->One angle valve is still out of stock.
+
 
 ## MDC
 | Part  | Quantity | Part Number|Unit Price(USD)|
@@ -102,7 +103,7 @@ List for Vacuum Chamber
 |**Total Amount**| | | $1060.00|
 
 
-## Kimball Physics
+## Kimball Physics[^2]
 | Part  | Quantity | Part Number|
 |:------------:|:------:|:--------:|
 |Spherical Cube-4.5''|1|MCF450-SphCube-E6A8|
@@ -137,6 +138,10 @@ List for Vacuum Chamber
 | 总出厂价 |  |  | 18129.42 |  |  |  |  |
 | 运费及保险费 |  |  | 200.00 |  |  |  |  |
 | 总价 |  |  | 18329.42  |  |  |  |  |
+
+[^1]: The angle valve is out of stock, and so not ordered.
+[^2]: Refer to the previous table.
+
 
 -----------------
 
