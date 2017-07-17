@@ -1,6 +1,8 @@
 List for Vacuum Chamber
----------------------
-- 负责人： 梅全鑫
+==================
+
+> 购买人： 梅全鑫
+
 ## Kurt J. Lesker(Shanghai, China)
 | Part  | Quantity | Part Number|Unit Price(RMB)|
 |:------------:|:------:|:--------:|:----:|
@@ -14,7 +16,7 @@ List for Vacuum Chamber
 |1.33'' blank|10|F0133X000N|93.00|
 |5-way cross 4.5''|1|C5-0450S|6920.00|
 |4-way cross 2.75''|6|C-0275|1170.00|
-|Conical reducer nipple 2.75'' to 1.33''|5|CRN275X133|975|
+|Conical reducer nipple 2.75'' to 1.33''|5|CRN275X133|975.00|
 |Copper Gaskets|20|GA-0133|145.00|
 |Copper Gaskets|10|GA-275|190.00|
 |Copper Gaskets|10|GA-450|260.00|
@@ -30,8 +32,7 @@ List for Vacuum Chamber
 |Reducing Cross|1|C-0800-275|6420.00|
 |2.75'' Blank Flange|5|F0275X000N|110.00|
 
-
-
+**Total Amount:** 93913.56+98124.39+8813.61(Divided into 3 orders with 10% discount)
 
 
 ## MDC
