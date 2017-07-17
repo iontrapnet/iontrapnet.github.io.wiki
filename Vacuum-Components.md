@@ -1,6 +1,6 @@
 List for Vacuum Chamber
 ---------------------
-
+- 负责人： 梅全鑫
 ## Kurt J. Lesker
 | Part  | Quantity | Part Number|
 |:------------:|:------:|:--------:|
@@ -48,23 +48,7 @@ List for Vacuum Chamber
 |25PIN MICRO D 2.75 DS CF 2.75'' 25-pin feedthrough 10A 300VDC |5|9162003|
 |Accessories for 9162003|5|9912452, 9921025, 9921033|
 |Sockets|10 pkg|9924067|
-| 1.33英寸观察窗       | 20 | 245.00 | 4900.00 | VP UV GRD ZEROL 00.75in 1.33     | 9722013 | MDC | 美国 |梅全鑫|
-| 8针电力引线          | 4  | 545.00 | 2180.00 | MPIN 8 .094 2.75 DS 23A 700VDC   | 9142010 | MDC | 美国 |梅全鑫|
-| 8针电力引线安装装置  | 4  | 40.00  | 160.00  | INSTALL KIT 2.73 DS FLG          | 9912452 | MDC | 美国 |梅全鑫|
-| 8针电力引线连接      | 4  | 100.00 | 400.00  | CONN PUSHON 0.094DIA 10PK        | 9924003 | MDC | 美国 |梅全鑫|
-| 8针电力引线陶瓷珠    | 4  | 45.00  | 180.00  | CERAMIC BEADS 0.102DIA           | 9951003 | MDC | 美国 |梅全鑫|
-| 26针电力引线         | 2  | 665.00 | 1330.00 | 26PIN DD 4.00 DS 10A 300VDC      | 9162007 | MDC | 美国 |梅全鑫|
-| 26针电力引线安装装置 | 2  | 45.00  | 90.00   | INSTALL KIT 4.47 DS FLG          | 9912454 | MDC | 美国 |梅全鑫|
-| 26针电力引线连接     | 2  | 65.00  | 130.00  | CONN PUSHON 0.094DIA 10PK        | 9921029 | MDC | 美国 |梅全鑫|
-| 26针电力引线真空线   | 2  | 365.00 | 730.00  | VACUUM SIDE CABLE KIT            | 9921037 | MDC | 美国 |梅全鑫|
-| 4针高压电力引线      | 10 | 160.00 | 1600.00 | PWR 5KV 15AMP 4PIN DS 1.33       | 9422025 | MDC | 美国 |梅全鑫|
-| 2针高压电力引线      | 10 | 145.00 | 1450.00 | PWR 5KV 15AMP 2PIN DS 1.33DIA    | 9422010 | MDC | 美国 |梅全鑫|
-| 2针电力引线          | 4  | 140.00 | 560.00  | PWR 0.5KV 16AMP 2PIN DS 1.33DIA  | 9412001 | MDC | 美国 |梅全鑫|
-| 25针电力引线         | 5  | 870.00 | 4350.00 | 25PIN MICRO D 2.75 DS 10A 300VDC | 9162003 | MDC | 美国 |梅全鑫|
-| 25针电力引线安装装置 | 5  | 40.00  | 200.00  | INSTALL KIT 2.73 DS FLG          | 9912452 | MDC | 美国 |梅全鑫|
-| 25针电力引线连接     | 5  | 120.00 | 600.00  | AIR SIDE CABLE KIT               | 9921025 | MDC | 美国 |梅全鑫|
-| 25针电力引线真空线   | 5  | 470.00 | 2350.00 | VACUUM SIDE CABLE KIT            | 9921033 | MDC | 美国 |梅全鑫|
-| 真空插口             | 10 | 35.00  | 350.00  | IN VAC SOCKETS                   | 9924067 | MDC | 美国 |梅全鑫|
+
 ## Accu Glass
 | Part  | Quantity | Part Number|
 |:------------:|:------:|:--------:|
@@ -77,14 +61,6 @@ List for Vacuum Chamber
 |26 AWG, Kapton Insulated Wire. 30' ft. long 600VAC, 2kVDC 3AMP|2| 112366|
 |Kapton Insulated Wire Stripper: 16-26 AWG Wire Size.|1|100195|
 
-|24AWG真空漆包线|2| 42.00USD| 84.00| 2kVDC/4Amps, 30ft length/pack|112615|Accu-Glass|美国|梅全鑫|
-|24AWG低温真空漆包线|  3| 58.00| 174.00|3kVDC/1Amps, 15ft length/pack| 112746|Accu-Glass|美国|梅全鑫|
-|20AWG高压真空漆包线|  2| 109.00|218.00|30kVDC/11Amps, 15ft length/pack | 112716|Accu-Glass|美国|梅全鑫|
-|18AWG真空漆包线|2| 94.00| 188.00|2kVDC/14Amps, 15ft length/pack|112697|Accu-Glass|美国|梅全鑫|
-|20AWG真空漆包线|2| 48.00| 96.00| 2kVDC/11Amps, 30ft length/pack|100675|Accu-Glass|美国|梅全鑫|
-|22AWG真空漆包线|2| 46.00| 92.00| 2kVDC/5.5Amps, 30ft length/pack|100680|Accu-Glass|美国|梅全鑫|
-|26AWG真空漆包线|2| 39.00| 78.00| 2kVDC/3Amps, 30ft length/pack| 112366|Accu-Glass|美国|梅全鑫|
-|电线去皮机| 1| 130.00|130.00|16 ~ 26 AWG Wire Size.|100195|Accu-Glass|美国|梅全鑫|
 
 
 ## Kimball Physics
@@ -102,3 +78,8 @@ List for Vacuum Chamber
 |Silver Plated Bolts|10|8-32 x 1/2"|
 |Silver Plated Bolts|10|5/16-24 x 3/4"|
 |Silver Plated Bolts|10|1/4-28 x 1/2"|
+
+## Pelco高效陶瓷粘合剂
+| Part  | Quantity | Part Number|Amount|
+|:------------:|:------:|:--------:|:----:|
+|高效陶瓷粘合剂|1|FP16026/1pint|￥3000.00|
