@@ -28,6 +28,8 @@ Order List for trapped ions
 | [部分真空零部件](https://eyun.baidu.com/s/3kVJtqw3) | 1批 | 17,216 USD | 17,216 USD | | | Kimball physics | 美国 | C.M.L |
 
 
+------------------
+
 List for Vacuum Chamber
 ==================
 
@@ -136,4 +138,5 @@ List for Vacuum Chamber
 | 运费及保险费 |  |  | 200.00 |  |  |  |  |
 | 总价 |  |  | 18329.42  |  |  |  |  |
 
+-----------------
 
