@@ -1,34 +1,34 @@
 List for Vacuum Chamber
 ---------------------
 - 负责人： 梅全鑫
-## Kurt J. Lesker
-| Part  | Quantity | Part Number|
-|:------------:|:------:|:--------:|
-| Conical reducer -6'' to 4.5'' | 6 | CRN600X450 |
-| 6'' to 4.5'' reducer flange| 6 | RF600X450|
-|4.5'' to 2.75'' reducer flange| 6 | RF450X275|
-|Bakeable all metal angle valve| 4 | VZCR40R|
-|Bakeable all metal gate valvec|4|SG0250MCCF|
-|Zero length viewport 4.5''| 2 | VPZL-450Q|
-|1.33'' window UV| 4| VPZL-133Q|
-|1.33'' blank|10|F0133X000N|
-|5-way cross 4.5''|1|C5-0450S|
-|4-way cross 2.75''|6|C-0275|
-|Conical reducer nipple 2.75'' to 1.33''|5|CRN275X133|
-|Copper Gaskets|20|GA-0133|
-|Copper Gaskets|10|GA-275|
-|Copper Gaskets|10|GA-450|
-|Copper Gaskets|5|GA-600|
-|Hex Head Bolt Kits|20|SBK832050,HBK25028088,HBK31224125|
-|Vented Ag-plated Socket Head Bolts|20|HCHU2528-150S4PV,HCHU3124-125S4PV, HCHU0832-050S4PV|
-|inline connector|5|FTAIBC058|
-|Bellows|1|MH-CF-C48|
-|Standard Tee|1|T-0275|
-|Conical Reducer Nipple|1|CRN600X275|
-|Grasket|1|GA-0800|
-|Angle Valve|1|VZCR40R|
-|Reducing Cross|1|C-0800-275|
-|2.75'' Blank Flange|5|F0275X000N|
+## Kurt J. Lesker(Shanghai, China)
+| Part  | Quantity | Part Number|Unit Price(RMB)|
+|:------------:|:------:|:--------:|:----:|
+| Conical reducer -6'' to 4.5'' | 6 | CRN600X450 |2060.00|
+| 6'' to 4.5'' reducer flange| 6 | RF600X450|1155.00|
+|4.5'' to 2.75'' reducer flange| 6 | RF450X275|765.00|
+|Bakeable all metal angle valve| 4 | VZCR40R|5915.00|
+|Bakeable all metal gate valvec|4|SG0250MCCF|14000.00|
+|Zero length viewport 4.5''| 2 | VPZL-450Q|5480.00|
+|1.33'' window UV| 4| VPZL-133Q|1690.00|
+|1.33'' blank|10|F0133X000N|93.00|
+|5-way cross 4.5''|1|C5-0450S|6920.00|
+|4-way cross 2.75''|6|C-0275|1170.00|
+|Conical reducer nipple 2.75'' to 1.33''|5|CRN275X133|975|
+|Copper Gaskets|20|GA-0133|145.00|
+|Copper Gaskets|10|GA-275|190.00|
+|Copper Gaskets|10|GA-450|260.00|
+|Copper Gaskets|5|GA-600|385.00|
+|Hex Head Bolt Kits|20|SBK832050,HBK25028088,HBK31224125|110.00, 135.00, 265.00|
+|Vented Ag-plated Socket Head Bolts|25|HCHU2528-150S4PV,HCHU3124-125S4PV, HCHU0832-050S4PV|90.00,65.00, 30.00|
+|inline connector|10|FTAIBC058|395.00|
+|Bellows|1|MH-CF-C48|2165.00|
+|Standard Tee|1|T-0275|900.00|
+|Conical Reducer Nipple|1|CRN600X275|2280.00|
+|Grasket|1|GA-0800|545.00|
+|Angle Valve|1|VZCR40R|5919.00|
+|Reducing Cross|1|C-0800-275|6420.00|
+|2.75'' Blank Flange|5|F0275X000N|110.00|
 
 
 
