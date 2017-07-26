@@ -33,7 +33,9 @@ Order List for trapped ions
 |频率计|1|308|308|-|HC-F1000L|泽丰盛|中国|石元峰|
 |数字万用表|1|580|580|-|F17B|福禄克|中国|石元峰|
 | 物镜 | 2 | ¥38974 | ¥77948 | Focal Length(mm):20.0, Working Distance(mm):13.0 | UVO-20.0-10.0-355-532 | CVI | 美国 | 张艺泓 |
-
+|铷原子钟|1|$3,045 | $3,045 | - | FS725 | SRS | 美国 | 姜越 |
+| EMCCD |2|$35,000 | $70,000 | - | DU-897U-CS0-#BV | Andor | 英国 | 姜越 |
+| EOM |4+4|€9,123.00+€4,318.00 | €53,764.00 | - |  EO-WG14.7M2-VIS, EO-T2100M3-VIS | Qubig | 德国 | 姜越 |
 ------------------
 
 List for Vacuum Chamber
@@ -149,4 +151,3 @@ List for Vacuum Chamber
 
 
 -----------------
-
