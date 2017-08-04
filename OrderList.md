@@ -26,7 +26,7 @@ Order List for trapped ions
 | YB-174 | 500.0 mg | 7.77 USD/mg | 3,885 USD | | Ytterbium metal solid | National Isotope Development Center | 美国 | C.M.L |
 | 空心阴极灯 | 5 | 19500 RMB | 97500 RMB | | L2783-70NE-YB | 滨松光子学 | 日本 | C.M.L |
 | [部分真空零部件](https://eyun.baidu.com/s/3kVJtqw3) | 1批 | 17,216 USD | 17,216 USD | | | Kimball physics | 美国 | C.M.L |
-| 光子计数探头 | 5 |  |  |  | H10682-210 | 滨松光子学 | 日本 | 王峻 |
+| 光子计数探头 | 5 | 11500 RMB | 57500 RMB |  | H10682-210 | 滨松光子学 | 日本 | 王峻 |
 | 阵列光电倍增管 | 1 | 40500 RMB | 40500 RMB |  | H7260-200 | 滨松光子学 | 日本 | 王峻 |
 | 平衡放大光电探测器 | 2 | 13016.25 RMB | 26032.50 RMB |  | PDB450A-AC | ThorLabs | 美国 | 王峻 |
 |直流电源|1|360|360|-|NY1305DF-B|泽丰盛|中国|石元峰|
