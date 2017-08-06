@@ -36,6 +36,8 @@ Order List for trapped ions
 |铷原子钟|1|$3,045 | $3,045 | - | FS725 | SRS | 美国 | 姜越 |
 | EMCCD |2|$35,000 | $70,000 | - | DU-897U-CS0-#BV | Andor | 英国 | 姜越 |
 | EOM |4+4|€9,123.00+€4,318.00 | €53,764.00 | - |  EO-WG14.7M2-VIS, EO-T2100M3-VIS | Qubig | 德国 | 姜越 |
+|  16通道直流高压电源+控制盒 |2+1|2*€4675.00+€3450.00 | €13500.00 | 16通道全正+16通道全负|EHS F020X, ECH 244 | ISEG | 德国 | 梅全鑫 |
+
 ------------------
 
 List for Vacuum Chamber
@@ -69,14 +71,21 @@ List for Vacuum Chamber
 |Standard Tee|1|T-0275|900.00|
 |Conical Reducer Nipple|1|CRN600X275|2280.00|
 |Grasket|2|GA-0800|545.00|
-|Angle Valve[^1]|1|VZCR40R|5919.00|
-|Reducing Cross|1|C-0800-275|6420.00|
+|Angle Valve|1|VZCR40R|5919.00|
+|Reducing Cross|1|C-0600-275|6420.00|
 |2.75'' Blank Flange|5|F0275X000N|110.00|
+|4.5'' reentrant window custom|6|XTEMP-FT Q20090-3|6400.00|
+|2.75'' feedthrough for surface trap|4|EFT0245063|1495.00|
+|1.33'' feedthrough for surface trap|4|EFT0143052|1015.00|
+|2.75'' viewport|24|VPZL-275Q|1670.00|
+|2.75'' full nipple|6|FN-0275|525.00|
 
-### Order list
+### Order list(tax included)
 - ￥93913.56
 - ￥98124.39
-- ￥8813.61
+- ￥6765.53
+- ￥6574.52
+- ￥98774.91
 
 > One of the angle valve used for the TPS-Mobile is out of stock, and so not ordered.
 
