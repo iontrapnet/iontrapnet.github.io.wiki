@@ -48,7 +48,7 @@ List for Vacuum Chamber
 > 购买人： 梅全鑫
 > 
 
-## Kurt J. Lesker(Shanghai, China)
+## Kurt J. Lesker(Shanghai, China)（待收货）
 | Part  | Quantity | Part Number|Unit Price(RMB)|
 |:------------:|:------:|:--------:|:----:|
 | Conical reducer -6'' to 4.5'' | 6 | CRN600X450 |2060.00|
@@ -91,7 +91,7 @@ List for Vacuum Chamber
 
 > One of the angle valve used for the TPS-Mobile is out of stock, and so not ordered.
 
-## MDC
+## MDC（外贸公司处理中）
 | Part  | Quantity | Part Number|Unit Price(USD)|
 |:------------:|:------:|:--------:|:---:|
 |1.33'' window UV|20|9722013|245.00|
@@ -108,7 +108,7 @@ List for Vacuum Chamber
 |**Freight and insurance charge**| $620.00|**Total Amount** |$22180.00|
 
 
-## Accu Glass
+## Accu Glass（外贸公司处理中）
 | Part  | Quantity | Part Number|Unit Price(USD)|
 |:------------:|:------:|:--------:|:----:|
 |24 AWG, Kapton Insulated Wire. 30' ft. long    600VAC, 2kVDC, 4AMP|2| 112615|42.00|
@@ -122,7 +122,7 @@ List for Vacuum Chamber
 |**Total Amount**| | | $1060.00|
 
 
-## Kimball Physics
+## Kimball Physics（外贸公司处理中）
 | Part  | Quantity | Part Number|
 |:------------:|:------:|:--------:|
 |Spherical Cube-4.5''|1|MCF450-SphCube-E6A8|
@@ -140,13 +140,13 @@ List for Vacuum Chamber
 
 >Price details could be reached at the previous table.
 
-## Pelco高效陶瓷粘合剂
+## Pelco高效陶瓷粘合剂（院内申请，待配货）
 | Part  | Quantity | Part Number|Amount|
 |:------------:|:------:|:--------:|:----:|
 |高效陶瓷粘合剂|1|FP16026/1pint|￥3000.00|
 
 
-## Agilent(TPS-mobile)
+## Agilent(TPS-mobile)（外贸公司处理中）
 | 仪器名称 | 数量 | 单价（USD） | 金额（USD） | 规格 | 型号 | 参考厂家 | 国别  地区 |
 |:----------------:|:-----:|:-----------:|:-----------:|:-----------------------------:|:----------:|:--------:|:----------:|
 | 分子泵机组系统 | 1 | 8750.68 | 8750.68 | Turbo Pumping System - Mobile | G8701A | 安捷伦 | 美国 |
@@ -160,7 +160,7 @@ List for Vacuum Chamber
 | 运费及保险费 |  |  | 200.00 |  |  |  |  |
 | 总价 |  |  | 18329.42  |  |  |  |  |
 
-## SAES NEXTorr Pump
+## SAES NEXTorr Pump（外贸公司处理中）
 | 仪器名称 |  数量 | 单价（USD） | 金额（USD） |       规格      |      型号      | 参考厂家 | 国别  地区 |
 |:--------:|:-----:|:-----------:|:-----------:|:---------------:|:--------------:|:--------:|:----------:|
 | 吸气剂泵 |   2   |   9799.10   |   19598.20  | 对H2抽速 300l/s | NEXTorr D300-5 |   SAES   |   意大利   |
