@@ -26,9 +26,9 @@ Order List for trapped ions
 || YB-174 | 500.0 mg | 7.77 USD/mg | 3,885 USD | | Ytterbium metal solid | National Isotope Development Center | 美国 | C.M.L |
 || 空心阴极灯 | 5 | 19500 RMB | 97500 RMB | | L2783-70NE-YB | 滨松光子学 | 日本 | C.M.L |
 |签订合同|钨丝|5m|￥419.60/m|￥2,098.00||Diameter : 0.6mm, Purity : 99.95%, Condition : Clean|Goodfellow|英国|C.M.L|
-|签订合同|铍铜合金丝|10 pcs|￥139.60/pc|￥1396.00||Diameter : 0.5mm, Condition : Straight wire
-Temper : Hard, Length : 70mm|Goodfellow|英国|C.M.L|
-|| [部分真空零部件](https://eyun.baidu.com/s/3kVJtqw3) | 1批 | 17,216 USD | 17,216 USD | | | Kimball physics | 美国 | C.M.L |
+|签订合同|铍铜合金丝|10 pcs|￥139.60/pc|￥1396.00||Diameter : 0.5mm, Condition : Straight wire Temper : Hard, Length:
+70mm|Goodfellow|英国|C.M.L|
+|| [部分真空零部件](https://eyun.baidu.com/s/3kVJtqw3) | 1批 | 17,216 USD | 17,216 USD | | | Kimball physics | 美国 | C.M.L|
 || 光子计数探头 | 5 | 11500 RMB | 57500 RMB |  | H10682-210 | 滨松光子学 | 日本 | 王峻 |
 || 阵列光电倍增管 | 1 | 40500 RMB | 40500 RMB | 32通道 | H7260-200 | 滨松光子学 | 日本 | 王峻 |
 || 平衡放大光电探测器 | 2 | 13016.25 RMB | 26032.50 RMB |  | PDB450A-AC | ThorLabs | 美国 | 王峻 |
