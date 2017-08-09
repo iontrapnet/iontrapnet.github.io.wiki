@@ -40,7 +40,7 @@ Order List for trapped ions
 |设备处申请| EOM |4+4|€9,123.00+€4,318.00 | €53,764.00 | - |  EO-WG14.7M2-VIS, EO-T2100M3-VIS | Qubig | 德国 | 姜越 |
 |设备处申请|  16通道直流高压电源+控制盒 |2+1|2*€4675.00+€3450.00 | €13500.00(运保费700) | 16通道全正+16通道全负|EHS F020X, ECH 244 | ISEG | 德国 | 梅全鑫 | 
 |申请中|SHG倍频+TA+锁频模块|1+1+1|€122800|€122800|435.5nm倍频|DLC TA-SHG PRO 436|Toptica|德国|梅全鑫|
-|申请中|窄带滤波片|10|$405|$4330($280运保费)|(窄带滤波)[https://searchlight.semrock.com/?sid=2fad12f5-3ca2-44b6-8d08-41cb2d01ba37]|FF01-370/6-25|Semrock（英科代理）|美国|梅全鑫|
+|申请中|窄带滤波片|10|$405|$4330($280运保费)|[窄带滤波](https://searchlight.semrock.com/?sid=2fad12f5-3ca2-44b6-8d08-41cb2d01ba37 )|FF01-370/6-25|Semrock（英科代理）|美国|梅全鑫|
 |申请中|ATF cavity|1|$23310|$23310($350运保费)|435.5nm窄线宽稳频|Cavity Assembly, Notched, 50 mm dia. × 100 mm long, 871 nm（额外有一对镜子）|ATF（英科代理）|美国|梅全鑫|
 ------------------
 
