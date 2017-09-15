@@ -277,7 +277,7 @@ List for optical components （武汉优光科技，已通过审核）
 
 
 ------
-Signal source and oscilloscope
+Signal source and oscilloscope（待谈判）
 =======
 > 购买人：蔡明磊
 >
@@ -302,6 +302,42 @@ Components for laser frequency stabilization
 | 提交审核 | 镜面抛光   | 1批 | 5000 | 5000  |        ||力美特真空技术|中国|
 | 提交审核 | 镀金       | 1批 | 2800 | 2800  |        ||力美特真空技术|中国|
 | 提交审核 | 除气       | 1批 | 3000 | 3000  |        ||力美特真空技术|中国|
+-------
+微波元器件（mini-circuits，待谈判）
+=======
+> 购买人：蔡明磊
+>
+| 仪器名称   | 数量 | 单价（￥） | 金额（￥） | 型号   | 参考厂家 | 国别 |
+|------------|----|-------|-------|-----------------|---------------|------|
+| 衰减器     | 3  | 1235  | 3705  | BW-S30W20+      | mini-circuits | 美国 |
+| 衰减器     | 1  | 2090  | 2090  | BW-N40W50+      | mini-circuits | 美国 |
+| 衰减器     | 2  | 130   | 260   | VAT-1+          | mini-circuits | 美国 |
+| 衰减器     | 2  | 130   | 260   | VAT-2+          | mini-circuits | 美国 |
+| 衰减器     | 2  | 130   | 260   | VAT-5+          | mini-circuits | 美国 |
+| 衰减器     | 2  | 130   | 260   | VAT-10+         | mini-circuits | 美国 |
+| 开关       | 15 | 600   | 9000  | ZFSWHA-1-20+    | mini-circuits | 美国 |
+| 功率探头   | 3  | 9360  | 28080 | PWR-8GHS-RC     | mini-circuits | 美国 |
+| 移相器     | 10 | 1350  | 13500 | ELS-450         | mini-circuits | 美国 |
+| 放大器     | 8  | 4575  | 36600 | ZHL-03-5WF      | mini-circuits | 美国 |
+| 放大器     | 2  | 9850  | 19700 | ZHL-5W-1+       | mini-circuits | 美国 |
+| 放大器     | 2  | 13500 | 27000 | ZVE-3W-83+      | mini-circuits | 美国 |
+| 放大器     | 2  | 13500 | 27000 | ZVE-3W-183+     | mini-circuits | 美国 |
+| 混频器     | 3  | 450   | 1350  | ZX05-153-S+     | mini-circuits | 美国 |
+| 混频器     | 10 | 485   | 4850  | ZFM-3+          | mini-circuits | 美国 |
+| 偏置器     | 3  | 1255  | 3765  | ZABT-80W-13+    | mini-circuits | 美国 |
+| 放大器     | 10 | 800   | 8000  | ZFL-500LN+      | mini-circuits | 美国 |
+| 放大器     | 3  | 1565  | 4695  | ZX60-183A+      | mini-circuits | 美国 |
+| 滤波器     | 3  | 325   | 975   | SLP-250+        | mini-circuits | 美国 |
+| 滤波器     | 3  | 350   | 1050  | SHP-250+        | mini-circuits | 美国 |
+| 滤波器     | 2  | 325   | 650   | SLP-50+         | mini-circuits | 美国 |
+| 滤波器     | 2  | 350   | 700   | SLP-1.9+        | mini-circuits | 美国 |
+| 滤波器     | 3  | 325   | 975   | SLP-10.7+       | mini-circuits | 美国 |
+| 滤波器     | 2  | 325   | 650   | SLP-21.4+       | mini-circuits | 美国 |
+| 功分器     | 3  | 505   | 1515  | ZFSC-2-1W+      | mini-circuits | 美国 |
+| 混频器     | 3  | 350   | 1050  | ZX05-1L-S+      | mini-circuits | 美国 |
+| 放大器     | 2  | 20190 | 40380 | TVA-R5-13A+     | mini-circuits | 美国 |
+| 耦合器     | 5  | 589   | 2945  | ZFBDC20-62HP-S+ | mini-circuits | 美国 |
+| 压控衰减器 | 4  | 460   | 1840  | ZX73-2500-S+    | mini-circuits | 美国 |
 -------
 > 购买人：赵文定
 >
