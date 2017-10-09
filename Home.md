@@ -14,7 +14,7 @@
 
 可能解决发热与能耗问题的量子可逆计算。关键词：信息熵，热力学第二定律
 
-* [Reversible computing](https://en.wikipedia.org/wiki/Reversible_computing)
+* [可逆计算](https://en.wikipedia.org/wiki/Reversible_computing)
 
 解线性方程组类：
 * [加速Google的PageRank搜索排名算法](https://www.technologyreview.com/s/426348/quantum-pagerank-algorithm-outperforms-classical-version/)
@@ -25,7 +25,23 @@
 
 # What
 
+量子比特：
+* 量子比特：维度为2的量子态/二能级系统
+* 多量子比特：量子态直积
+* 量子测量：密度矩阵求偏迹
+* [量子信息概论-郭光灿](http://wls.iphy.ac.cn/Chinese/1219/1/lzgx/0.pdf)
+
+量子门：
+* [Bloch球上的旋转与Pauli矩阵](http://www.vcpc.univie.ac.at/~ian/hotlist/qc/talks/bloch-sphere-rotations.pdf)
+* [通用量子门](https://en.wikipedia.org/wiki/Quantum_gate#Universal_quantum_gates)
+* [通用可逆量子门（可用于证明量子计算机能完成所有经典计算）](https://en.wikipedia.org/wiki/Toffoli_gate)
+
+量子电路：
+* [量子电路描述语言QASM](https://www.media.mit.edu/quanta/qasm2circ/)
+
 # Who
+
+* [量子云计算IBM Q](https://www.research.ibm.com/ibm-q/)
 
 # How
 
