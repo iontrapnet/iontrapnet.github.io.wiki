@@ -23,7 +23,7 @@
 理论计算机界研究得比较多的：
 * [Grover算法](https://en.wikipedia.org/wiki/Grover%27s_algorithm)
 
-# What
+# What（什么是量子计算机，由哪些部分构成
 
 量子比特：
 * 量子比特：维度为2的量子态/二能级系统
@@ -39,8 +39,16 @@
 量子电路：
 * [量子电路描述语言QASM](https://www.media.mit.edu/quanta/qasm2circ/)
 
-# Who
+# Who（谁在做量子计算机
 
+离子阱组（大都有GitHub）：
+* [NIST组](https://www.nist.gov/pml/time-and-frequency-division/ion-storage)
+* [Blatt组（Ca 40）](http://quantumoptics.at/en/)
+* [Monroe组（Yb 171）](http://iontrap.umd.edu/)
+* [Oxford组（Ca 43）](https://www2.physics.ox.ac.uk/research/ion-trap-quantum-computing-group)
+* [Berkeley组（Surface Trap）](http://physics.berkeley.edu/research/haeffner)
+
+超导组：
 * [量子云计算IBM Q](https://www.research.ibm.com/ibm-q/)
 
 # How
