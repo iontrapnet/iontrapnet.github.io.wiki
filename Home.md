@@ -101,7 +101,7 @@
 * [AccuGlass的线和连接件](https://accuglassproducts.com/home.php)
 * [以及代理不靠谱准备弃的某公司](https://www.mdcvacuum.com/MDCMain.aspx)
 * [螺旋谐振腔理论计算](https://link.springer.com/article/10.1007/s00340-011-4837-0)
-* [WW同学的note](http://www.iontrap.net/-/HelicalResonator.pptx)
+* [WW同学的note](http://www.iontrap.net/-/static/HelicalResonator.pptx)
 * [基于MOSFET Inverter的RF产生放大“魔法”电路（你们可以开个页面专门讲这个@GaiusSheh）](http://aip.scitation.org/doi/10.1063/1.3558569)
 * [好用的电路模拟网页](http://www.falstad.com/circuit/)
 * [电路教程](http://www.electronics-tutorials.ws/)
