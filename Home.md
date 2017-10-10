@@ -70,8 +70,9 @@
 # How（不知道
 
 实验综述：
+* [囚禁Yb离子系统](https://www.szhang.net/notes/2015/10/05/trapped-ion/)
+* [Daily operations与Quantum manipulation章节-@siangzhang](https://www.szhang.net/research/phd-thesis/qcsti.pdf)
 * [四杆阱/Yb离子-Olmschenk](http://iontrap.umd.edu/wp-content/uploads/2013/10/olmschenk_thesis_2009.pdf)
-* [囚禁离子系统](https://www.szhang.net/notes/2015/10/05/trapped-ion/)
 * [刀片阱/5比特量子计算机-Debnath](http://iontrap.umd.edu/wp-content/uploads/2013/10/Shantanu_Debnath_ThesisV1.pdf)
 
 代码/设计：
@@ -81,15 +82,18 @@
 * [m-labs](https://github.com/m-labs)
 
 真空系统：
+* [Vacuum system章节-@siangzhang](https://www.szhang.net/research/phd-thesis/qcsti.pdf)
 * [很多人的本科毕业论文就是搭真空系统（顺带也做个螺旋谐振腔）](https://www.amherst.edu/system/files/Phyo%20Kyaw.pdf)
-* [主要原料就是那几个大组的博士论文，还有Kurt J. Lesker的管道](http://www.lesker.com/)
+* [主要原料就是那几个大组的博士论文（不仅仅是真空，几乎所有技术细节都可以找到），还有Kurt J. Lesker的管道](http://www.lesker.com/)
 * [Kimball Physics的腔](http://www.kimballphysics.com/)
 * [SAES的泵](https://www.saesgetters.com/products/nextorr-pumps)
 * [AccuGlass的线和连接件](https://accuglassproducts.com/home.php)
 * [以及代理不靠谱准备弃的某公司](https://www.mdcvacuum.com/MDCMain.aspx)
 * [螺旋谐振腔理论计算](https://link.springer.com/article/10.1007/s00340-011-4837-0)
-* [基于MOSFET Inverter的RF产生放大“魔法”电路](http://aip.scitation.org/doi/10.1063/1.3558569)
+* [WW同学的note（还没加上）]()
+* [基于MOSFET Inverter的RF产生放大“魔法”电路（你们可以开个页面专门讲这个@GaiusSheh）](http://aip.scitation.org/doi/10.1063/1.3558569)
 * [好用的电路模拟网页](http://www.falstad.com/circuit/)
+* [电路教程](http://www.electronics-tutorials.ws/)
 
 宏观阱设计：
 * [RMP综述（文末代码网站已挂）](http://journals.aps.org/rmp/abstract/10.1103/RevModPhys.82.2609)
@@ -102,4 +106,30 @@
 * [芯片阱模拟工具](https://github.com/nist-ionstorage/electrode)
 * [芯片阱设计指南](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4883307/)
 * [高光学孔径芯片阱](http://prod.sandia.gov/techlib/access-control.cgi/2016/160796r.pdf)
-* 请两位（不认得你们的GitHub账号）补充
+* 请两位（不认得你俩的GitHub账号）补充
+
+光学系统：
+* [光学实验课件](http://www.colorado.edu/physics/phys3340/phys3340_fa12/optics.html)
+* [激光稳频](https://jila.colorado.edu/yelabs/sites/default/files/uploads/HdbkOpticsV4_27.pdf)
+* [Toptica稳频模块](http://www.toptica.com/products/tunable-diode-lasers/laser-locking-electronics/)
+* [370nm激光的PDH稳频与阴极灯稳频（@Maverickcml的文档）]()
+* [高斯光束](https://www.rp-photonics.com/gaussian_beams.html)
+* [探测成像与多通道AOM的addressing（@ZYH1995的文档）]()
+* [声/电光调制器](http://www.linos.com/pages/mediabase/original/EOM_AOM_NL_2_2009_e_8311.pdf)
+* [二维AOD的addressing（@congzlwag的文档）]()
+
+控制电路：
+* [Control System章节-@siangzhang](https://www.szhang.net/research/phd-thesis/qcsti.pdf)
+* [运算放大器应用手册](http://www.analog.com/cn/education/education-library/op-amp-applications-handbook.html)
+* [基于基本运放电路的模拟PID](http://www.polymtl.ca/labrobot/pdf/PID.pdf)
+* [Martinis组的FPGA教程](http://web.physics.ucsb.edu/~martinisgroup/tutorials.shtml)
+* [基于FPGA的PID+锁相放大器](https://github.com/nist-ionstorage/digital-servo)
+* [基于RedPitaya的PID+锁相放大器](https://github.com/jordens/redpid)
+* [基于RedPitaya的稳频系统](https://github.com/lneuhaus/pyrpl)
+* [基于FPGA的DDS信号源和时序发生器](http://aip.scitation.org/doi/10.1063/1.4935476)
+* [基于BeagleBone的时序发生器](http://iopscience.iop.org/article/10.1088/0957-0233/26/9/095302/meta)
+
+软件：
+* [神器Mathematica不解释，如何学习见知乎](https://www.zhihu.com/question/25039966)
+* [买不起正版的Mathematica就用Python，可以从这个省流量的Anaconda源安装](https://mirror.tuna.tsinghua.edu.cn/help/anaconda/)
+> 以上两个软件已经可以做所有事情，嗯你没听错就是所有事情，从理论推导到实验设备控制到数据分析到写论文和打电话提醒你老板在找你赶紧来实验室吧
