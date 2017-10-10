@@ -94,7 +94,8 @@
 真空系统：
 * [Vacuum system章节-@siangzhang](https://www.szhang.net/research/phd-thesis/qcsti.pdf)
 * [很多人的本科毕业论文就是搭真空系统（顺带也做个螺旋谐振腔）](https://www.amherst.edu/system/files/Phyo%20Kyaw.pdf)
-* [主要原料就是那几个大组的博士论文（不仅仅是真空，几乎所有技术细节都可以找到），还有Kurt J. Lesker的管道](http://www.lesker.com/)
+* 主要原料就是那几个大组的博士论文（不仅仅是真空，几乎所有技术细节都可以找到）
+* [还有Kurt J. Lesker的管道](http://www.lesker.com/)
 * [Kimball Physics的腔](http://www.kimballphysics.com/)
 * [SAES的泵](https://www.saesgetters.com/products/nextorr-pumps)
 * [AccuGlass的线和连接件](https://accuglassproducts.com/home.php)
@@ -108,7 +109,8 @@
 宏观阱设计：
 * [RMP综述（文末代码网站已挂）](http://journals.aps.org/rmp/abstract/10.1103/RevModPhys.82.2609)
 * [我们自己写了套势场模拟（边界元）和运动模拟（Euler法）](https://github.com/iontrapnet/BEM)
-* [势场模拟有限元边界元都可以，有商业软件COMSOL](http://www.comsol.com/)
+* 势场模拟有限元边界元方法都可以
+* [有商业软件COMSOL](http://www.comsol.com/)
 * [或者CPO](https://electronoptics.com/Products/CPO3D)
 * 请@Ricardo-May补充
 
@@ -130,6 +132,8 @@
 
 控制电路：
 * [Control System章节-@siangzhang](https://www.szhang.net/research/phd-thesis/qcsti.pdf)
+* 主要包括半导体激光/脉冲激光/RF的稳频/稳功率辅助电路
+* 以及为实现量子门操作对应的分段Hamiltonian的调制微波信号和TTL时序信号
 * [运算放大器应用手册](http://www.analog.com/cn/education/education-library/op-amp-applications-handbook.html)
 * [基于基本运放电路的模拟PID](http://www.polymtl.ca/labrobot/pdf/PID.pdf)
 * [Martinis组的FPGA教程](http://web.physics.ucsb.edu/~martinisgroup/tutorials.shtml)
