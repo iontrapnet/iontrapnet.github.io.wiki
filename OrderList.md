@@ -53,7 +53,7 @@ List for Vacuum Chamber
 
 > 购买人： 梅全鑫
 
-## Kurt J. Lesker(Shanghai, China)（待收货）
+## Kurt J. Lesker(Shanghai, China)（已到货，仅剩下定制倒视窗没到）
 
 | Part  | Quantity | Part Number|Unit Price(RMB)|
 |:------------:|:------:|:--------:|:----:|
@@ -97,7 +97,7 @@ List for Vacuum Chamber
 
 > One of the angle valve used for the ULE is out of stock, and so not ordered.
 
-## MDC（外贸公司处理中）
+## MDC（已付款）
 
 | Part  | Quantity | Part Number|Unit Price(USD)|
 |:------------:|:------:|:--------:|:---:|
@@ -149,14 +149,14 @@ List for Vacuum Chamber
 
 >Price details could be reached at the previous table.
 
-## Pelco高效陶瓷粘合剂（院内申请，待配货）
+## Pelco高效陶瓷粘合剂（已到货）
 
 | Part  | Quantity | Part Number|Amount|
 |:------------:|:------:|:--------:|:----:|
 |高效陶瓷粘合剂|1|FP16026/1pint|￥3000.00|
 
 
-## Agilent(TPS-mobile)（外贸公司处理中）
+## Agilent(TPS-mobile)（已付款）
 
 | 仪器名称 | 数量 | 单价（USD） | 金额（USD） | 规格 | 型号 | 参考厂家 | 国别  地区 |
 |:----------------:|:-----:|:-----------:|:-----------:|:-----------------------------:|:----------:|:--------:|:----------:|
@@ -171,7 +171,7 @@ List for Vacuum Chamber
 | 运费及保险费 |  |  | 200.00 |  |  |  |  |
 | 总价 |  |  | 18329.42  |  |  |  |  |
 
-## SAES NEXTorr Pump（外贸公司处理中）
+## SAES NEXTorr Pump（已付款）
 
 | 仪器名称 |  数量 | 单价（USD） | 金额（USD） |       规格      |      型号      | 参考厂家 | 国别  地区 |
 |:--------:|:-----:|:-----------:|:-----------:|:---------------:|:--------------:|:--------:|:----------:|
