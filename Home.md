@@ -107,6 +107,7 @@
 * [螺旋谐振腔理论计算](https://link.springer.com/article/10.1007/s00340-011-4837-0)
 * [WW同学的note](http://www.iontrap.net/-/pdf/HelicalResonator.pdf)
 * [基于MOSFET Inverter的RF产生放大“魔法”电路（你们可以开个页面专门讲这个@GaiusSheh）](http://aip.scitation.org/doi/10.1063/1.3558569)
+* [关于魔法电路的具体细节](https://www.zybuluo.com/Gaiussheh/note/910265)
 * [好用的电路模拟网页](http://www.falstad.com/circuit/)
 * [电路教程](http://www.electronics-tutorials.ws/)
 
