@@ -1,5 +1,22 @@
 > 说明：当我写下心愿后发现成了一个个小项目。但这个页面其实真的是个心愿单，大家可以随意加上自己的心愿（小目标），比如“我想学会Mathematica，1.2.3， blahblah...”，
 -----
+
+# 良好的沟通合作体系
+
+* 团队的效率溢价来自于成员之间的沟通合作
+* 实验积累的关键在于每件事做到有个结论
+* 调研过程中的知识、链接随手记下，随时整理成为文档
+* 让自己成为某些领域的专家
+* 但一个领域的专家在接触另一个领域时就应该是“无知”的
+* 听报告时不要害怕暴露自己的“无知”，不懂就问
+
+## Markdown
+1. Wiki（不支持公式）。例如：https://github.com/iontrapnet/-/wiki/2D-AOD
+2. GitHub Pages的post功能，例如：https://github.com/iontrapnet/iontrapnet.github.io/blob/master/_posts/2017-10-14-AOD-Investigation.md ，编辑后会出现在： http://www.iontrap.net/notes/2017/10/14/AOD-Investigation/
+3. "作业部落" 。比如“魔法电路”的note：https://www.zybuluo.com/Gaiussheh/note/910265
+4. 图片（或者pdf/word/ppt）上传到：https://github.com/iontrapnet/-/ ，然后可以通过：http://www.iontrap.net/-/ 外链
+5. 印象笔记/为知笔记
+
 # 多离子运动模拟
 
 ## 问题
