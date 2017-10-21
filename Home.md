@@ -117,7 +117,14 @@
 * 势场模拟有限元边界元方法都可以
 * [有商业软件COMSOL](http://www.comsol.com/)
 * [或者CPO](https://electronoptics.com/Products/CPO3D)
-* 请@Ricardo-May补充
+* ![立方腔真空系统设计](http://www.iontrap.net/-/pic/VACUUM%20SYSTEM_CUBE-NoHoler.png)
+* ![八角腔真空系统设计](http://www.iontrap.net/-/pic/VACUUM%20SYSTEM_Octagon_Line.png)
+* [八角腔离子阱支架设计](http://www.iontrap.net/-/pdf/BladeHolder八角腔（Macor）.pdf)
+* [立方腔离子阱支架设计](http://www.iontrap.net/-/pdf/BladeHolder%20-立方腔（Macor）.pdf)
+* [八角腔Oven 设计1](http://www.iontrap.net/-/pdf/不锈钢OvenHolder八角腔1.pdf)
+* [八角腔Oven设计2](http://www.iontrap.net/-/pdf/不锈钢OvenHolder八角腔2.pdf)
+* [立方腔oven设计](http://www.iontrap.net/-/pdf/ovenholder立方腔（Macor）.pdf)
+* [八角腔不锈钢离子阱支架设计](http://www.iontrap.net/-/pdf/不锈钢_TrapHolder.pdf)
 
 芯片阱设计：
 * [芯片阱模拟工具](https://github.com/nist-ionstorage/electrode)
