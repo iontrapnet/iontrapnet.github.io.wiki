@@ -190,8 +190,6 @@ List for surface trap
 |发货|导视窗|2|￥21820|-|33.6mm深和30.6mm深|XTEMP-FT|科特莱思科|中国|赵文定|
 |发货|导视窗|1|￥21820|-|36mm深|XTEMP-FT|科特莱思科|中国|赵文定|
 |发货|双面法兰|3|￥1270|3429|6''CF 4''Bore|DFF600X400|科特莱思科|中国|赵文定|
-
-
 |转交外贸公司|bottom feedthrough|3|$2,640.00|$7920.00|4 ea. 25D|602331|Accu-glass|美国 | 姜越 |
 |转交外贸公司|power feedthrough|3| $384.00 |$1152.00|5kVDC/30Amps|A1836-1-CF |Accu-glass|美国 | 姜越 |
 |转交外贸公司|CPGA|100| $29.80 |$2980.00|100pins|CPG10039|Spectrum semi|美国| 姜越 |
