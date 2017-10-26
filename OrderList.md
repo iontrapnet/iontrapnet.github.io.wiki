@@ -54,7 +54,7 @@ List for Vacuum Chamber
 
 > 购买人： 梅全鑫
 
-## Kurt J. Lesker(Shanghai, China)（已到货，仅剩下定制倒视窗没到）
+## Kurt J. Lesker(Shanghai, China)（已到货）
 
 | Part  | Quantity | Part Number|Unit Price(RMB)|
 |:------------:|:------:|:--------:|:----:|
@@ -98,7 +98,7 @@ List for Vacuum Chamber
 
 > One of the angle valve used for the ULE is out of stock, and so not ordered.
 
-## MDC（已付款）
+## MDC（已付款，2017-12-12发货）
 
 | Part  | Quantity | Part Number|Unit Price(USD)|
 |:------------:|:------:|:--------:|:---:|
@@ -116,7 +116,7 @@ List for Vacuum Chamber
 |**Freight and insurance charge**| $620.00|**Total Amount** |$22180.00|
 
 
-## Accu Glass（外贸公司处理中）
+## Accu Glass（已付款）
 
 | Part  | Quantity | Part Number|Unit Price(USD)|
 |:------------:|:------:|:--------:|:----:|
@@ -131,7 +131,7 @@ List for Vacuum Chamber
 |**Total Amount**| | | $1060.00|
 
 
-## Kimball Physics（外贸公司处理中）
+## Kimball Physics（已付款）
 
 | Part  | Quantity | Part Number|
 |:------------:|:------:|:--------:|
@@ -172,7 +172,7 @@ List for Vacuum Chamber
 | 运费及保险费 |  |  | 200.00 |  |  |  |  |
 | 总价 |  |  | 18329.42  |  |  |  |  |
 
-## SAES NEXTorr Pump（已付款）
+## SAES NEXTorr Pump（已付款，11月初到货）
 
 | 仪器名称 |  数量 | 单价（USD） | 金额（USD） |       规格      |      型号      | 参考厂家 | 国别  地区 |
 |:--------:|:-----:|:-----------:|:-----------:|:---------------:|:--------------:|:--------:|:----------:|
