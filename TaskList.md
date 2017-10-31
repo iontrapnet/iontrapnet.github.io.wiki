@@ -42,5 +42,8 @@
 # 2017年11月
 
 ## 真空小组（梅全鑫、赵文定）
-- [ ] trap holder 清洗
+- [x] trap holder 清洗
 - [ ] trap 组装
+- [ ] 买blade trap 螺丝，买 4-rod trap 螺丝
+- [ ] 买陶瓷管
+- [ ] 买金带
