@@ -31,6 +31,7 @@
 参考：
 * [Quantum Computation and Quantum Information-Nielsen](http://www-reynal.ensea.fr/docs/iq/QC10th.pdf)
 * [量子计算机研究-李承祖](http://www.imqmd.com/income/Bei_hai_2011/%E6%9D%8E%E6%89%BF%E7%A5%96_%E5%9B%BD%E9%98%B2%E7%A7%91%E5%A4%A7.pdf)
+* [Quantum Algorithm Zoo](http://math.nist.gov/quantum/zoo/)
 
 # What（什么是
 
