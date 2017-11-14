@@ -131,7 +131,7 @@ List for Vacuum Chamber
 |**Total Amount**| | | $1060.00|
 
 
-## Kimball Physics（已付款）
+## Kimball Physics（已到货）
 
 | Part  | Quantity | Part Number|
 |:------------:|:------:|:--------:|
