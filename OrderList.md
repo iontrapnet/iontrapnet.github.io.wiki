@@ -86,8 +86,8 @@ List for Vacuum Chamber
 |4.5'' reentrant window custom|6|XTEMP-FT Q20090-3|6400.00|
 |2.75'' feedthrough for surface trap|4|EFT0245063|1495.00|
 |1.33'' feedthrough for surface trap|4|EFT0143052|1015.00|
-|2.75'' viewport|24|VPZL-275Q|1670.00|
-|2.75'' full nipple|6|FN-0275|525.00|
+|2.75'' viewport for surface trap|24|VPZL-275Q|1670.00|
+|2.75'' full nipple for surface trap|6|FN-0275|525.00|
 
 ### Order list(tax included)
 - ￥93913.56
