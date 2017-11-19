@@ -158,6 +158,7 @@
 * [基于BeagleBone的时序发生器](http://iopscience.iop.org/article/10.1088/0957-0233/26/9/095302/meta)
 * [电路板的绘制Eagle PCB 教程](http://arduino.tw/index.php/course/getting-started-eagle.html)
 * [EAGlE学习超强推荐,非常详细](https://learn.sparkfun.com/tutorials/using-eagle-board-layout)
+* [eagle 简易教材.zqx](http://www.iontrap.net/-/pdf/eagle快速入门.pdf)
 
 软件：
 * [神器Mathematica不解释，如何学习见知乎](https://www.zhihu.com/question/25039966)
