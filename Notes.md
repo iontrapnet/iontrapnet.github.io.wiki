@@ -12,6 +12,7 @@ Notes for Vacuum System
 
 ## 清洗
 - Holder可以用超声清洗，丙酮、无水乙醇，清洗完毕用锡纸包裹
+- 刀片可以用超声清洗
 
 
 ## 4-rod trap
