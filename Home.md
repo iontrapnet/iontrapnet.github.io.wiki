@@ -1,7 +1,6 @@
 * [买买买](./OrderList)
 * [TODO](./TaskList)
 * [小目标](./WishList)
-* [Surface Trap to Do](./SurfaceTrap)
 -----
 
 > 注：引用的网址很随意不一定是原始论文，选的是我好找的，打开速度快的，内容还可以的。每个列表都不完整省去了最后一句话：待补充。
