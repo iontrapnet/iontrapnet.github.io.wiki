@@ -1,5 +1,3 @@
-* [买买买](./OrderList)
-* [TODO](./TaskList)
 * [小目标](./WishList)
 -----
 
