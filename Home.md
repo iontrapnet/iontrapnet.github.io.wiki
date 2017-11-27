@@ -137,7 +137,7 @@
 * [激光稳频](https://jila.colorado.edu/yelabs/sites/default/files/uploads/HdbkOpticsV4_27.pdf)
 * [Toptica稳频模块](http://www.toptica.com/products/tunable-diode-lasers/laser-locking-electronics/)
 * [370nm激光的PDH稳频与阴极灯稳频（@Maverickcml的文档）](http://www.iontrap.net/-/pdf/LaserStabilization.pdf)
-* [成像系统(ion_trap中的章节)](https://http://www.iontrap.net/-/pdf/ion_trap.pdf)
+* [成像系统(ion_trap中的章节)](https://www.iontrap.net/-/pdf/ion_trap.pdf)
 * [高斯光束](https://www.rp-photonics.com/gaussian_beams.html)
 * [oslo教程(@AprilSuna)](http://www.iontrap.net/-/pdf/oslo-wy.pdf)
 * [像差教程(@AprilSuna)](http://www.iontrap.net/-/pdf/像差-wy.pdf)
