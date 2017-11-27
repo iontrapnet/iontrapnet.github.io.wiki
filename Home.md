@@ -139,6 +139,8 @@
 * [370nm激光的PDH稳频与阴极灯稳频（@Maverickcml的文档）](http://www.iontrap.net/-/pdf/LaserStabilization.pdf)
 * [成像系统(ion_trap中的章节)](https://github.com/iontrapnet/-/blob/master/pdf/ion_trap.pdf)
 * [高斯光束](https://www.rp-photonics.com/gaussian_beams.html)
+* [oslo教程(@AprilSuna)](http://www.iontrap.net/-/pdf/oslo-wy.pdf)
+* [像差教程(@AprilSuna)](http://www.iontrap.net/-/pdf/像差-wy.pdf)
 * [探测成像与多通道AOM的addressing（@ZYH1995的文档）]()
 * [声/电光调制器](http://www.linos.com/pages/mediabase/original/EOM_AOM_NL_2_2009_e_8311.pdf)
 * [二维AOD的addressing（@congzlwag的文档）](http://www.iontrap.net/notes/2017/10/14/AOD-Investigation/)
