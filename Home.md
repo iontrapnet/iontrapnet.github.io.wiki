@@ -83,7 +83,7 @@
 * [四杆阱/Yb离子-Olmschenk](http://iontrap.umd.edu/wp-content/uploads/2013/10/olmschenk_thesis_2009.pdf)
 * [刀片阱/5比特量子计算机-Debnath](http://iontrap.umd.edu/wp-content/uploads/2013/10/Shantanu_Debnath_ThesisV1.pdf)
 
-![load and trap with lasers](http://www.iontrap.net/-/pic/LoadIon.png)
+![load and trap with lasers](http://www.iontrap.net/-/img/LoadIon.png)
 ![Yb energy levels](http://www.iontrap.net/-/img/Yb.PNG)
 > @[Chew08](http://iontrap.umd.edu/wp-content/uploads/2013/10/Chew_Thesis1.pdf)
 
@@ -115,8 +115,8 @@
 * 势场模拟有限元边界元方法都可以
 * [有商业软件COMSOL](http://www.comsol.com/)
 * [或者CPO](https://electronoptics.com/Products/CPO3D)
-* ![立方腔真空系统设计](http://www.iontrap.net/-/pic/VACUUM%20SYSTEM_CUBE-NoHoler.png)
-* ![八角腔真空系统设计](http://www.iontrap.net/-/pic/VACUUM%20SYSTEM_Octagon_Line.png)
+* ![立方腔真空系统设计](http://www.iontrap.net/-/img/VACUUM%20SYSTEM_CUBE-NoHoler.png)
+* ![八角腔真空系统设计](http://www.iontrap.net/-/img/VACUUM%20SYSTEM_Octagon_Line.png)
 * [八角腔离子阱支架设计](http://www.iontrap.net/-/pdf/BladeHolder八角腔（Macor）.pdf)
 * [立方腔离子阱支架设计](http://www.iontrap.net/-/pdf/BladeHolder%20-立方腔（Macor）.pdf)
 * [八角腔Oven 设计1](http://www.iontrap.net/-/pdf/不锈钢OvenHolder八角腔1.pdf)
