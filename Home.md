@@ -84,7 +84,7 @@
 * [刀片阱/5比特量子计算机-Debnath](http://iontrap.umd.edu/wp-content/uploads/2013/10/Shantanu_Debnath_ThesisV1.pdf)
 
 ![load and trap with lasers](http://www.iontrap.net/-/pic/LoadIon.png)
-![Yb energy levels](http://www.iontrap.net/-/pic/Yb.PNG)
+![Yb energy levels](http://www.iontrap.net/-/img/Yb.PNG)
 > @[Chew08](http://iontrap.umd.edu/wp-content/uploads/2013/10/Chew_Thesis1.pdf)
 
 代码/设计：
