@@ -7,11 +7,11 @@
 
 几个计算复杂度大大优于目前经典算法的量子算法被发现。以Shor算法为例：
 
-* [量子计算机与离子阱实验（刚讲完RSA与Shor算法）](http://www.iontrap.net/notes/2017/09/25/QCITE/)
+* [量子计算机与离子阱实验（刚讲完RSA与Shor算法）](https://iontrapnet.github.io/notes/2017/09/25/QCITE/)
 
 可能解决指数复杂度的量子多体模拟问题。以Ising模型为例：
 
-* [Ising模型（暂时只讲完经典部分）](http://www.iontrap.net/notes/2017/09/25/IsingModel/)
+* [Ising模型（暂时只讲完经典部分）](https://iontrapnet.github.io/notes/2017/09/25/IsingModel/)
 * [Ising模型量子模拟Nature文章](http://www.nature.com/nature/journal/v465/n7298/abs/nature09071.html)
 
 可能解决发热与能耗问题的量子可逆计算。关键词：信息熵，热力学第二定律
@@ -103,7 +103,7 @@
 * [AccuGlass的线和连接件](https://accuglassproducts.com/home.php)
 * [以及代理不靠谱准备弃的某公司](https://www.mdcvacuum.com/MDCMain.aspx)
 * [螺旋谐振腔理论计算](https://link.springer.com/article/10.1007/s00340-011-4837-0)
-* [WW同学的note](http://www.iontrap.net/-/pdf/HelicalResonator.pdf)
+* [WW同学的note](https://iontrapnet.github.io/-/pdf/HelicalResonator.pdf)
 * [基于MOSFET Inverter的RF产生放大“魔法”电路（你们可以开个页面专门讲这个@GaiusSheh）](http://aip.scitation.org/doi/10.1063/1.3558569)
 * [关于魔法电路的具体细节](https://www.zybuluo.com/Gaiussheh/note/910265)
 * [好用的电路模拟网页](http://www.falstad.com/circuit/)
@@ -115,14 +115,14 @@
 * 势场模拟有限元边界元方法都可以
 * [有商业软件COMSOL](http://www.comsol.com/)
 * [或者CPO](https://electronoptics.com/Products/CPO3D)
-* ![立方腔真空系统设计](http://www.iontrap.net/-/img/VACUUM%20SYSTEM_CUBE-NoHoler.png)
-* ![八角腔真空系统设计](http://www.iontrap.net/-/img/VACUUM%20SYSTEM_Octagon_Line.png)
-* [八角腔离子阱支架设计](http://www.iontrap.net/-/pdf/BladeHolder八角腔（Macor）.pdf)
-* [立方腔离子阱支架设计](http://www.iontrap.net/-/pdf/BladeHolder%20-立方腔（Macor）.pdf)
-* [八角腔Oven 设计1](http://www.iontrap.net/-/pdf/不锈钢OvenHolder八角腔1.pdf)
-* [八角腔Oven设计2](http://www.iontrap.net/-/pdf/不锈钢OvenHolder八角腔2.pdf)
-* [立方腔oven设计](http://www.iontrap.net/-/pdf/ovenholder立方腔（Macor）.pdf)
-* [八角腔不锈钢离子阱支架设计](http://www.iontrap.net/-/pdf/不锈钢_TrapHolder.pdf)
+* ![立方腔真空系统设计](https://iontrapnet.github.io/-/img/VACUUM%20SYSTEM_CUBE-NoHoler.png)
+* ![八角腔真空系统设计](https://iontrapnet.github.io/-/img/VACUUM%20SYSTEM_Octagon_Line.png)
+* [八角腔离子阱支架设计](https://iontrapnet.github.io/-/pdf/BladeHolder八角腔（Macor）.pdf)
+* [立方腔离子阱支架设计](https://iontrapnet.github.io/-/pdf/BladeHolder%20-立方腔（Macor）.pdf)
+* [八角腔Oven 设计1](https://iontrapnet.github.io/-/pdf/不锈钢OvenHolder八角腔1.pdf)
+* [八角腔Oven设计2](https://iontrapnet.github.io/-/pdf/不锈钢OvenHolder八角腔2.pdf)
+* [立方腔oven设计](https://iontrapnet.github.io/-/pdf/ovenholder立方腔（Macor）.pdf)
+* [八角腔不锈钢离子阱支架设计](https://iontrapnet.github.io/-/pdf/不锈钢_TrapHolder.pdf)
 
 芯片阱设计：
 * [芯片阱模拟工具](https://github.com/nist-ionstorage/electrode)
@@ -134,14 +134,14 @@
 * [光学实验课件](http://www.colorado.edu/physics/phys3340/phys3340_fa12/optics.html)
 * [激光稳频](https://jila.colorado.edu/yelabs/sites/default/files/uploads/HdbkOpticsV4_27.pdf)
 * [Toptica稳频模块](http://www.toptica.com/products/tunable-diode-lasers/laser-locking-electronics/)
-* [370nm激光的PDH稳频与阴极灯稳频（@Maverickcml的文档）](http://www.iontrap.net/-/pdf/LaserStabilization.pdf)
-* [成像系统(ion_trap中的章节)](https://www.iontrap.net/-/pdf/ion_trap.pdf)
+* [370nm激光的PDH稳频与阴极灯稳频（@Maverickcml的文档）](https://iontrapnet.github.io/-/pdf/LaserStabilization.pdf)
+* [成像系统(ion_trap中的章节)](https://iontrapnet.github.io/-/pdf/ion_trap.pdf)
 * [高斯光束](https://www.rp-photonics.com/gaussian_beams.html)
-* [oslo教程(@Wy)](http://www.iontrap.net/-/pdf/oslo-wy.pdf)
-* [像差教程(@Wy)](http://www.iontrap.net/-/pdf/像差-wy.pdf)
+* [oslo教程(@Wy)](https://iontrapnet.github.io/-/pdf/oslo-wy.pdf)
+* [像差教程(@Wy)](https://iontrapnet.github.io/-/pdf/像差-wy.pdf)
 * [探测成像与多通道AOM的addressing（@ZYH1995的文档）]()
 * [声/电光调制器](http://www.linos.com/pages/mediabase/original/EOM_AOM_NL_2_2009_e_8311.pdf)
-* [二维AOD的addressing（@congzlwag的文档）](http://www.iontrap.net/notes/2017/10/14/AOD-Investigation/)
+* [二维AOD的addressing（@congzlwag的文档）](https://iontrapnet.github.io/notes/2017/10/14/AOD-Investigation/)
 
 控制电路：
 * [Control System章节-@siangzhang](https://www.szhang.net/research/phd-thesis/qcsti.pdf)
@@ -157,7 +157,7 @@
 * [基于BeagleBone的时序发生器](http://iopscience.iop.org/article/10.1088/0957-0233/26/9/095302/meta)
 * [电路板的绘制Eagle PCB 教程](http://arduino.tw/index.php/course/getting-started-eagle.html)
 * [EAGlE学习超强推荐,非常详细](https://learn.sparkfun.com/tutorials/using-eagle-board-layout)
-* [eagle 简易教材.zqx](http://www.iontrap.net/-/pdf/eagle快速入门.pdf)
+* [eagle 简易教材.zqx](https://iontrapnet.github.io/-/pdf/eagle快速入门.pdf)
 
 软件：
 * [神器Mathematica不解释，如何学习见知乎](https://www.zhihu.com/question/25039966)
